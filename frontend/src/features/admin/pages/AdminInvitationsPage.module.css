@@ -1,0 +1,83 @@
+.stack {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.stack > * {
+  width: 100%;
+}
+
+.stack > button {
+  width: auto;
+}
+
+/* Job sources: starter list of companies. */
+.suggestions {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.suggestion {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+}
+
+/* A note on the page background (not in a card): darker text keeps 4.5:1 contrast. */
+.pageNote {
+  margin: var(--space-3) 0 var(--space-6);
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+.suggestionFilter {
+  max-width: 20rem;
+  margin-bottom: var(--space-4);
+}
+
+.suggestionGroup + .suggestionGroup {
+  margin-top: var(--space-6);
+}
+
+.suggestionGroupTitle {
+  margin: 0 0 var(--space-3);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-semibold);
+  color: var(--text-secondary);
+}
+
+/* Job search feeds. */
+.feedList {
+  display: grid;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.feed {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.feed p {
+  margin: var(--space-1) 0 0;
+}
+
+.suggestionScroller {
+  max-height: 32rem;
+  overflow-y: auto;
+  padding-right: var(--space-2);
+}

@@ -1,0 +1,55 @@
+.grid {
+  display: grid;
+  gap: var(--space-6);
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+@media (max-width: 639px) {
+  .actions > * {
+    width: 100%;
+  }
+}
+
+.dataCard {
+  grid-column: 1 / -1;
+}
+
+.dataRows {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.dataRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.dataTitle {
+  font-weight: var(--weight-semibold);
+}
+
+.dataText {
+  max-width: 60ch;
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}

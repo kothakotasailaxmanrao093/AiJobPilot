@@ -1,0 +1,208 @@
+.grid {
+  display: grid;
+  gap: var(--space-6);
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: 2fr 1fr;
+    align-items: start;
+  }
+
+  /* The checklist fills the left column; the smaller cards stack on the right. */
+  .setupCard {
+    grid-row: span 3;
+  }
+}
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.step {
+  display: flex;
+  gap: var(--space-3);
+}
+
+.step > svg {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.stepDone {
+  color: var(--color-success-600);
+}
+
+.stepPending {
+  color: var(--border-strong);
+}
+
+.stepText {
+  min-width: 0;
+}
+
+.stepTitle {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  font-weight: var(--weight-semibold);
+}
+
+.stepDescription {
+  margin-top: 2px;
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.facts {
+  display: grid;
+  gap: var(--space-4);
+  margin: 0;
+}
+
+.facts dt {
+  font-size: var(--text-xs);
+  font-weight: var(--weight-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.facts dd {
+  margin: 2px 0 0;
+  overflow-wrap: anywhere;
+}
+
+.trustNote {
+  display: flex;
+  gap: var(--space-2);
+  margin-top: var(--space-6);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--border-default);
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.trustNote svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  color: var(--color-success-600);
+}
+
+.jobsSummary {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.jobsSummary svg {
+  flex-shrink: 0;
+  width: 1.5rem;
+  height: 1.5rem;
+  color: var(--action-primary);
+}
+
+.jobsSummary p {
+  margin: 0;
+}
+
+.jobsLink {
+  font-weight: var(--weight-semibold);
+}
+
+.topMatches {
+  display: grid;
+  gap: var(--space-3);
+  padding: 0;
+  margin: 0 0 var(--space-4);
+  list-style: none;
+}
+
+.topMatches li {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+}
+
+.topMatches a {
+  font-weight: var(--weight-semibold);
+  overflow-wrap: anywhere;
+}
+
+.mutedText {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+}
+
+.activityCard {
+  margin-bottom: var(--space-6);
+}
+
+.activity {
+  display: grid;
+  gap: var(--space-6);
+}
+
+@media (min-width: 1024px) {
+  .activity {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  background: var(--surface-subtle);
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+.tileLabel {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+}
+
+.tileValue {
+  margin: 0;
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-semibold);
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Standalone title links: set apart by position and weight, so no underline until hover. */
+.stepTitle a:not([class]),
+.topMatches a:not([class]) {
+  text-decoration: none;
+}
+
+.stepTitle a:not([class]):hover,
+.topMatches a:not([class]):hover {
+  text-decoration: underline;
+}

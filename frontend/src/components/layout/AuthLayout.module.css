@@ -1,0 +1,115 @@
+.layout {
+  display: grid;
+  min-height: 100dvh;
+}
+
+@media (min-width: 1024px) {
+  .layout {
+    grid-template-columns: minmax(380px, 5fr) 7fr;
+  }
+}
+
+/* ---- Brand panel (desktop only) ---------------------------------------- */
+.brandPanel {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .brandPanel {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: var(--space-10);
+    color: #fff;
+    background:
+      radial-gradient(120% 80% at 100% 0%, rgb(61 107 245 / 0.45), transparent 60%),
+      radial-gradient(90% 60% at 0% 100%, rgb(35 68 179 / 0.55), transparent 65%),
+      var(--color-neutral-950);
+  }
+}
+
+.pitch {
+  max-width: 420px;
+}
+
+.pitchTitle {
+  font-size: var(--text-3xl);
+  font-weight: var(--weight-bold);
+  letter-spacing: -0.02em;
+}
+
+.points {
+  display: grid;
+  gap: var(--space-3);
+  margin: var(--space-8) 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--text-on-sidebar);
+}
+
+.points li {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+}
+
+.points svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  color: var(--color-brand-500);
+}
+
+.legal {
+  font-size: var(--text-xs);
+  color: var(--text-on-sidebar);
+  opacity: 0.7;
+}
+
+/* ---- Form panel -------------------------------------------------------- */
+.formPanel {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-6) var(--space-5) var(--space-10);
+  background: var(--surface-card);
+}
+
+@media (min-width: 640px) {
+  .formPanel {
+    justify-content: center;
+    padding: var(--space-12);
+  }
+}
+
+.mobileBrand {
+  margin-bottom: var(--space-10);
+}
+
+@media (min-width: 1024px) {
+  .mobileBrand {
+    display: none;
+  }
+}
+
+.formContainer {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-bold);
+}
+
+.subtitle {
+  margin: var(--space-2) 0 var(--space-8);
+  color: var(--text-secondary);
+}
+
+.footer {
+  margin-top: var(--space-6);
+  font-size: var(--text-sm);
+  text-align: center;
+  color: var(--text-secondary);
+}

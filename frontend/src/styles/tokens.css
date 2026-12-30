@@ -1,0 +1,133 @@
+/*
+ * JobPilot AI design tokens.
+ * Every color, size and shadow in the app comes from here. Components never
+ * hard-code values; change a token and the whole product follows.
+ * Documented in docs/UI_UX_DESIGN.md.
+ */
+
+:root {
+  /* ---- Brand ------------------------------------------------------------ */
+  --color-brand-50: #eef4ff;
+  --color-brand-100: #dbe6ff;
+  --color-brand-300: #7c9cff; /* brand on dark surfaces: 7.4:1 on neutral-950 */
+  --color-brand-500: #3d6bf5;
+  --color-brand-600: #2c55dc;
+  --color-brand-700: #2344b3;
+  --color-brand-900: #14275f;
+
+  /* ---- Neutrals (cool slate) ------------------------------------------- */
+  --color-neutral-0: #ffffff;
+  --color-neutral-25: #fbfcfe;
+  --color-neutral-50: #f5f7fb;
+  --color-neutral-100: #eceff5;
+  --color-neutral-200: #dde2ec;
+  --color-neutral-300: #c5ccda;
+  --color-neutral-500: #6b7489;
+  --color-neutral-600: #535b6e;
+  --color-neutral-700: #3b4253;
+  --color-neutral-900: #141826;
+  --color-neutral-950: #0b0e18;
+
+  /* ---- Status ------------------------------------------------------------ */
+  --color-success-50: #ecfdf3;
+  --color-success-600: #127a4a;
+  --color-warning-50: #fff8eb;
+  --color-warning-600: #a15c07;
+  --color-danger-50: #fff1f0;
+  --color-danger-600: #c4302b;
+  --color-info-50: var(--color-brand-50);
+  --color-info-600: var(--color-brand-600);
+
+  /* ---- Semantic roles (what components use) ---------------------------- */
+  --surface-page: var(--color-neutral-50);
+  --surface-card: var(--color-neutral-0);
+  --surface-subtle: var(--color-neutral-25);
+  --surface-sunken: var(--color-neutral-100);
+  --surface-sidebar: var(--color-neutral-950);
+  --text-primary: var(--color-neutral-900);
+  --text-secondary: var(--color-neutral-600);
+  --text-muted: var(--color-neutral-500);
+  --text-on-brand: #ffffff;
+  --text-on-sidebar: #c9cfdd;
+  --text-on-sidebar-active: #ffffff;
+  --border-default: var(--color-neutral-200);
+  --border-strong: var(--color-neutral-300);
+  --action-primary: var(--color-brand-600);
+  --action-primary-hover: var(--color-brand-700);
+  --focus-ring: 0 0 0 3px rgb(61 107 245 / 0.35);
+
+  /* ---- Typography -------------------------------------------------------- */
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  --text-xs: 0.75rem;   /* 12 */
+  --text-sm: 0.875rem;  /* 14 */
+  --text-md: 1rem;      /* 16 - body; never smaller for inputs (iOS zoom) */
+  --text-lg: 1.125rem;  /* 18 */
+  --text-xl: 1.375rem;  /* 22 */
+  --text-2xl: 1.75rem;  /* 28 */
+  --text-3xl: 2.25rem;  /* 36 */
+  --text-4xl: clamp(2.25rem, 1.4rem + 3.4vw, 3.75rem);
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --leading-tight: 1.2;
+  --leading-normal: 1.55;
+
+  /* ---- Spacing (4px grid) ---------------------------------------------- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* ---- Shape & depth ----------------------------------------------------- */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-full: 999px;
+  --shadow-xs: 0 1px 2px rgb(20 24 38 / 0.06);
+  --shadow-sm: 0 1px 3px rgb(20 24 38 / 0.08), 0 1px 2px rgb(20 24 38 / 0.04);
+  --shadow-md: 0 8px 24px -6px rgb(20 24 38 / 0.12), 0 2px 6px rgb(20 24 38 / 0.05);
+  --shadow-lg: 0 24px 48px -12px rgb(20 24 38 / 0.22);
+
+  /* ---- Layout -------------------------------------------------------------- */
+  --sidebar-width: 256px;
+  --topbar-height: 64px;
+  --content-max-width: 1200px;
+  --touch-target: 44px;
+
+  /* ---- Motion -------------------------------------------------------------- */
+  --duration-fast: 120ms;
+  --duration-normal: 200ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+
+  /* ---- Layers -------------------------------------------------------------- */
+  --z-sticky: 10;
+  --z-drawer: 40;
+  --z-dialog: 50;
+  --z-toast: 60;
+
+  color-scheme: light;
+}
+
+/*
+ * Breakpoints (CSS custom properties cannot be used inside media queries,
+ * so these are the canonical values used throughout the stylesheets):
+ *   sm  640px   large phones landscape
+ *   md  768px   tablets
+ *   lg  1024px  laptops: sidebar becomes permanent
+ *   xl  1280px  desktops
+ */
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-normal: 0ms;
+  }
+}

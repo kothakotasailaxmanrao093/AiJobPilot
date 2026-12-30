@@ -1,0 +1,35 @@
+.bell {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+}
+
+.bell:hover {
+  background: var(--surface-sunken);
+  color: var(--text-primary);
+}
+
+.bell svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.count {
+  position: absolute;
+  top: 0.3rem;
+  right: 0.3rem;
+  min-width: 1.1rem;
+  height: 1.1rem;
+  padding: 0 0.25rem;
+  border-radius: 999px;
+  background: var(--color-danger-600);
+  color: #fff;
+  font-size: 0.6875rem;
+  font-weight: var(--weight-semibold);
+  line-height: 1.1rem;
+  text-align: center;
+}

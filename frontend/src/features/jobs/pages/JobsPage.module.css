@@ -1,0 +1,130 @@
+.filters {
+  display: grid;
+  gap: var(--space-3);
+}
+
+@media (min-width: 768px) {
+  .filters {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 1100px) {
+  .filters {
+    grid-template-columns: 2fr 1.5fr 1fr 1fr 1fr;
+    align-items: end;
+  }
+}
+
+.filterFooter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin: var(--space-4) 0;
+}
+
+.toggles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-6);
+}
+
+.filterNote {
+  margin: 0 0 var(--space-4);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.jobList {
+  display: grid;
+  gap: var(--space-3);
+  padding: 0;
+  margin: 0 0 var(--space-4);
+  list-style: none;
+}
+
+.jobCard {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  background: var(--surface-card);
+  transition: border-color 120ms ease;
+}
+
+.jobCard:hover,
+.jobCard:focus-within {
+  border-color: var(--border-strong);
+}
+
+.jobTitle {
+  margin: 0;
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  overflow-wrap: anywhere;
+}
+
+.jobTitle a {
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+/* The whole card is clickable via the title link's stretched hit area. */
+.jobCard {
+  position: relative;
+}
+
+.jobTitle a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.jobTitle a:focus-visible {
+  outline: none;
+}
+
+.jobCard:has(a:focus-visible) {
+  box-shadow: var(--focus-ring);
+}
+
+.jobMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.jobMeta span {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  overflow-wrap: anywhere;
+}
+
+.jobMeta svg {
+  flex-shrink: 0;
+  width: 1rem;
+  height: 1rem;
+}
+
+.jobTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.jobPosted {
+  margin: 0;
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.emptyLink {
+  font-weight: var(--weight-semibold);
+}
